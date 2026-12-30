@@ -18,8 +18,9 @@ Estudante no **3º período de Análise e Desenvolvimento de Sistemas (ADS)**, e
 
 ### 📂 Projetos em Destaque
 
-- **[Controle de Obras e APRs (SQL Server)](https://github.com)** *(Em desenvolvimento)* — Banco de dados relacional criado para gerenciar cronogramas, inspeções de qualidade e Análise Preliminar de Riscos em obras.
+- **[Controle de Obras e APRs (SQL Server)](https://github.com)** — Banco de dados relacional criado para gerenciar cronogramas, inspeções de qualidade e Análise Preliminar de Riscos em obras.
 - **[Diário de Estudos SQL](https://github.com)** — Repositório com meus scripts comentados, exercícios práticos e anotações de evolução.
+
 
 ---
 
